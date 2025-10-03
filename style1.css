@@ -1,0 +1,124 @@
+/* --- การตั้งค่าทั่วไป --- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 900px;
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* --- ส่วนหัว (Header) --- */
+header {
+    background-color: #3b5998;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+/* --- ส่วนเนื้อหาหลัก (Main Content) --- */
+main {
+    padding: 20px;
+}
+
+/* --- ส่วน Title พร้อมไอคอน --- */
+.title-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+.title-icon {
+    width: 50px;
+    height: 50px;
+}
+.title-text h1 { margin: 0 0 5px 0; }
+.title-text p { margin: 0; color: #555; }
+
+.info-box {
+    border: 1px solid #ccc;
+    padding: 5px 15px;
+    margin-bottom: 20px;
+    background-color: #fafafa;
+}
+
+/* --- Layout แบบสองคอลัมน์ --- */
+.columns-container {
+    display: flex;
+    gap: 40px;
+}
+.column {
+    flex: 1;
+}
+.column h2 {
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-top: 0;
+}
+
+/* --- การจัดวางไอคอนกับเนื้อหา --- */
+.icon-section {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+.section-icon {
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0; /* ป้องกันไม่ให้ไอคอนหดตัว */
+}
+.section-content {
+    flex-grow: 1;
+}
+.section-content h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* --- การจัดรูปแบบฟอร์ม (Form Styling) --- */
+.form-group {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+.form-group label {
+    flex-basis: 150px;
+}
+.form-group input {
+    padding: 5px;
+    border: 1px solid #ccc;
+    width: 100px;
+}
+input:read-only {
+    background-color: #e9e9e9;
+    cursor: not-allowed;
+}
+.operation-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+button {
+    padding: 5px 10px;
+    border: 1px solid #aaa;
+    background-color: #f0f0f0;
+    cursor: pointer;
+    border-radius: 3px;
+}
+button:hover {
+    background-color: #e0e0e0;
+}
+select, input[type="number"] {
+    padding: 5px;
+    border: 1px solid #ccc;
+}
